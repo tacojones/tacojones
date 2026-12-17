@@ -6,6 +6,9 @@ Right now I'm working on **No Gods Below**, a doom-soaked isometric action RPG b
 
 ## Selected work
 
+- [Y'ALL](https://nebulung.itch.io/yall) — a short Backrooms found-footage horror game
+- [Music Now Playing](https://github.com/tacojones/cinnamon-spices-desklets/tree/master/musicnowplaying%40tacojones) — a Cinnamon desklet for album art and MPRIS player controls
+- [Podcasts](https://github.com/tacojones/cinnamon-spices-desklets/tree/master/podcasts%40tacojones) — a Cinnamon desklet for following and playing podcast feeds
 - [Diehard4](https://github.com/tacojones/Diehard4) — a GTK3 theme
 - [Drone](https://github.com/tacojones/Drone) — dotfiles for a Linux desktop
 - [Startpage-Console](https://github.com/tacojones/Startpage-Console) — a browser start page with news, streaming audio, and podcasts
