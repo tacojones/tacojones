@@ -12,7 +12,6 @@ Right now I'm working on **No Gods Below**, a doom-soaked isometric action RPG b
 - [Diehard4](https://github.com/nebulung/Diehard4) — a dark theme suite for GTK, Cinnamon, Openbox, Xfwm, PekWM and tint2
 - [Music Now Playing](https://github.com/nebulung/MusicNowPlaying-Cinnamon) — a Cinnamon desklet for album art and MPRIS player controls
 - [Podcasts](https://github.com/nebulung/Podcasts-Cinnamon) — a Cinnamon desklet for following and playing podcast feeds
-- [Startpage-Console](https://github.com/nebulung/Startpage-Console) — a browser start page with news, streaming audio, and podcasts
 - [Minimal-Startpage](https://github.com/nebulung/Minimal-Startpage) — a minimal browser start page
 
 ## Elsewhere
